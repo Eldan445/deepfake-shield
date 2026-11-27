@@ -1,0 +1,19 @@
+---
+
+### 4. Verify Audio & Push to GitHub (`Eldan445/deepfake-shield`)
+
+1. **Test the Audio Endpoint First (Completes Step 2 from the Last Turn):**
+   Restart `python app.py` inside `backend\`, open the Chrome extension popup, switch the dropdown to **Audio**, upload any `.wav` or `.mp3` speech clip, and click **Analyze Media** so `Bgeorge/deepfake-audio-detector-wav2vec2` downloads and caches cleanly.
+2. **Create the Repository on GitHub:**
+   Go to [github.com/new](https://github.com/new) while logged in as `Eldan445`, name the repository `deepfake-shield`, leave "Add a README file" unchecked, and click **Create repository**.
+3. **Initialize, Commit, and Push from PowerShell:**
+   ```powershell
+   cd "C:\Users\GREAT JOE COMPUTERS\Desktop\deepfake-shield"
+   New-Item -ItemType File -Force backend\temp_uploads\.gitkeep | Out-Null
+   git init
+   git add .
+   git status
+   git commit -m "feat: implement multimodal Deepfake Shield extension and Flask XAI API"
+   git branch -M main
+   git remote add origin https://github.com/Eldan445/deepfake-shield.git
+   git push -u origin main

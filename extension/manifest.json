@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "The Deepfake Shield",
+  "version": "1.0.0",
+  "description": "Real-time AI-generated image, video, and audio detection with Explainable AI heatmaps.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": [
+    "http://127.0.0.1:5000/*",
+    "http://localhost:5000/*",
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "The Deepfake Shield"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

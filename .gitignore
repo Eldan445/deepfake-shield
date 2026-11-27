@@ -1,0 +1,19 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime temporary uploads & local benchmark telemetry logs
+backend/temp_uploads/*
+!backend/temp_uploads/.gitkeep
+backend/logs/*.csv
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip

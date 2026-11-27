@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Deepfake Shield</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🛡️ The Deepfake Shield</h1>
+      <p class="subtitle">Real-Time AI Media Forensics</p>
+    </div>
+    <span id="statusBadge" class="badge offline">Checking...</span>
+  </header>
+
+  <section class="card">
+    <h2>Direct Media Verification</h2>
+    <div class="controls">
+      <select id="modalitySelect">
+        <option value="image">Image (.jpg, .png, .webp)</option>
+        <option value="video">Video (.mp4, .webm)</option>
+        <option value="audio">Audio (.wav, .mp3, .flac)</option>
+      </select>
+      <input type="file" id="mediaFileInput" />
+      <button id="analyzeBtn">Analyze Media</button>
+    </div>
+  </section>
+
+  <section id="resultSection" class="card hidden">
+    <div class="verdict-row">
+      <span id="verdictLabel" class="verdict-pill">REAL</span>
+      <span id="confidenceText">Confidence: 0%</span>
+      <span id="latencyText" class="meta">0 ms</span>
+    </div>
+    <p id="explanationText" class="explanation"></p>
+
+    <div id="visualExplainBox" class="xai-grid hidden">
+      <div>
+        <span class="xai-label">Saliency Heatmap</span>
+        <img id="heatmapImg" alt="Saliency Heatmap" />
+      </div>
+      <div>
+        <span class="xai-label">ELA Compression Map</span>
+        <img id="elaImg" alt="ELA Map" />
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Recent Detection History</h2>
+    <ul id="historyList"></ul>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>

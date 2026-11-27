@@ -1,0 +1,34 @@
+.dfs-scan-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 999999;
+  background: rgba(15, 23, 42, 0.88);
+  color: #38bdf8;
+  border: 1px solid #38bdf8;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s ease;
+}
+
+.dfs-scan-btn:hover {
+  background: #0284c7;
+  color: #ffffff;
+}
+
+.dfs-scan-btn.fake {
+  background: rgba(185, 28, 28, 0.92);
+  border-color: #fca5a5;
+  color: #ffffff;
+}
+
+.dfs-scan-btn.real {
+  background: rgba(21, 128, 61, 0.92);
+  border-color: #86efac;
+  color: #ffffff;
+}
